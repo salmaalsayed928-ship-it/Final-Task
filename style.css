@@ -1,0 +1,241 @@
+/* ===== لوحة الألوان (متغيرات) ===== */
+:root {
+    --bg: #f4f5fb;
+    --card: #ffffff;
+    --text: #2b2d42;
+    --heading: #3a2e7a;
+    --accent: #5b45c9;
+    --accent-hover: #46339f;
+    --soft: #ece9fb;
+    --border: #dcd8f0;
+}
+
+/* ===== ألوان الوضع الليلي ===== */
+body.dark {
+    --bg: #14132b;
+    --card: #1f1d3d;
+    --text: #e6e6f2;
+    --heading: #c4b8ff;
+    --accent: #6f58e0;
+    --accent-hover: #5d47cc;
+    --soft: #2c2952;
+    --border: #3d3970;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ===== التنسيق العام والخطوط ===== */
+body {
+    margin: 0;
+    padding: 24px 16px;
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.9;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+header,
+main {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* ===== الترويسة ===== */
+header {
+    background-color: var(--card);
+    border-top: 6px solid var(--accent);
+    border-radius: 14px;
+    padding: 28px 24px;
+    margin-bottom: 24px;
+    text-align: center;
+    box-shadow: 0 4px 16px rgba(40, 30, 90, 0.08);
+}
+
+header p {
+    margin: 4px 0;
+}
+
+/* ===== العناوين ===== */
+h1 {
+    color: var(--heading);
+    font-size: 30px;
+    line-height: 1.6;
+    margin: 12px 0;
+}
+
+h2 {
+    color: var(--heading);
+    font-size: 24px;
+    margin-top: 0;
+    padding-bottom: 8px;
+    border-bottom: 3px solid var(--soft);
+}
+
+h3 {
+    color: var(--accent);
+    font-size: 20px;
+    margin-top: 28px;
+}
+
+body.dark h3 {
+    color: var(--heading);
+}
+
+p {
+    text-align: justify;
+}
+
+header p {
+    text-align: center;
+}
+
+/* ===== البطاقات (الأقسام) ===== */
+.card {
+    background-color: var(--card);
+    border-radius: 14px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 16px rgba(40, 30, 90, 0.08);
+}
+
+/* ===== الصورة ===== */
+img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 20px auto 0;
+    border-radius: 12px;
+}
+
+/* ===== مثال الكود ===== */
+pre {
+    background-color: #1e1e2e;
+    color: #e4e4f0;
+    padding: 18px;
+    border-radius: 10px;
+    overflow-x: auto;
+    font-size: 15px;
+    line-height: 1.6;
+    text-align: left;
+}
+
+/* ===== الجدول ===== */
+.table-box {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 520px;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid var(--border);
+    padding: 12px;
+    text-align: right;
+}
+
+th {
+    background-color: var(--accent);
+    color: #ffffff;
+}
+
+tr:nth-child(even) {
+    background-color: var(--soft);
+}
+
+/* ===== القوائم والروابط ===== */
+li {
+    margin-bottom: 10px;
+}
+
+a {
+    color: var(--accent);
+    font-weight: bold;
+}
+
+body.dark a {
+    color: var(--heading);
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+/* ===== الأزرار ===== */
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+button {
+    background-color: var(--accent);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 22px;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background-color: var(--accent-hover);
+    transform: translateY(-2px);
+}
+
+/* ===== رسالة الترحيب ===== */
+#welcomeMessage {
+    background-color: var(--soft);
+    border-radius: 10px;
+    padding: 12px;
+    margin-top: 16px;
+    font-weight: bold;
+}
+
+/* ===== الشاشات الصغيرة (الموبايل) ===== */
+@media (max-width: 600px) {
+    body {
+        font-size: 16px;
+        padding: 12px 10px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .card {
+        padding: 16px;
+    }
+
+    p {
+        text-align: right;
+    }
+
+    header p {
+        text-align: center;
+    }
+
+    button {
+        width: 100%;
+    }
+}
